@@ -1,0 +1,20 @@
+{
+  "include": ["server/**/*", "shared/**/*", "types/**/*"], 
+  "exclude": ["node_modules", "dist", "build", "client"],
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "outDir": "dist",
+    "rootDir": ".",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@shared/*": ["shared/*"]
+    },
+    "types": ["node", "express"]
+  }
+}
